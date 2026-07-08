@@ -1,16 +1,65 @@
-## Hi there 👋
+# 👋 Hi, I'm Adriana Alisha
 
-<!--
-**caa1212/caa1212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Bachelor of Computer Science (Graphics & Multimedia Technology) with Honours Student
 
-Here are some ideas to get you started:
+📍 Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+I am passionate about software development, web development, mobile application development, and Game Development.
+
+Currently seeking an Industrial Training placement from:
+
+📅 **17 August 2026 – 29 January 2027**
+
+---
+
+## 💻 Programming Languages
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- Java
+- Python
+- C#
+- C++
+
+---
+
+## 🛠 Tools
+
+- Android Studio
+- Unity
+- Visual Studio Code
+- Git
+- GitHub
+- XAMPP
+- MySQL
+- Kali Linux
+- Nmap
+- Wireshark
+- Metasploit
+
+---
+
+## 📚 Academic Projects
+
+- EasyPrint
+- AquaWatch
+- Unity Game
+- Campus Network Hardening
+- Artificial Neural Network
+- Smart City ICT Governance
+
+---
+
+## 📫 Contact
+
+Email:
+alisha.ica02@gmail.com
+
+LinkedIn:
+www.linkedin.com/in/adriana1212
